@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1058702567898",
+    "firebase_url": "https://digital-blood-bank-2296-default-rtdb.firebaseio.com",
+    "project_id": "digital-blood-bank-2296",
+    "storage_bucket": "digital-blood-bank-2296.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058702567898:android:6265e867dc146ebeb9f8e3",
+        "android_client_info": {
+          "package_name": "com.example.digital_blood_bank_2296"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQVMxp7JEPxEJpssHApcEqhu4Z8oehtz8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
